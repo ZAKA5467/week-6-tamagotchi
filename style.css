@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.tamagotchi {
+    background-color: #ffffff;
+    border: 3px solid #333;
+    border-radius: 20px;
+    padding: 20px;
+    width: 260px;
+    text-align: center;
+}
+
+.screen {
+    background-color: #d9f2ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen img {
+    max-width: 100px;
+    max-height: 100px;
+    width: auto;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+
+.stats {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.stat {
+    margin-bottom: 10px;
+}
+
+.stat span {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.bar {
+    background-color: #ddd;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+}
+
+.hunger {
+    width: 70%;
+    background-color: #ff6b6b;
+}
+
+.happiness {
+    width: 50%;
+    background-color: #feca57;
+}
+
+.energy {
+    width: 90%;
+    background-color: #1dd1a1;
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: #dddddd;
+}
